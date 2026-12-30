@@ -1,0 +1,146 @@
+{
+  "programme": {
+    "name": "Push Pull Legs",
+    "phases": [
+      {
+        "name": "Foundation",
+        "weeks_count": 4,
+        "weeks": [
+          {
+            "days": [
+              {
+                "title": "Push",
+                "exercises": [
+                  {
+                    "exercise_name": "Bench Press",
+                    "sets": [
+                      {
+                        "target_reps": 8,
+                        "rest_seconds": 120
+                      },
+                      {
+                        "target_reps": 8,
+                        "rest_seconds": 120
+                      },
+                      {
+                        "target_reps": 8,
+                        "rest_seconds": 120
+                      },
+                      {
+                        "target_reps": 8,
+                        "rest_seconds": 120
+                      }
+                    ]
+                  },
+                  {
+                    "exercise_name": "Overhead Press",
+                    "sets": [
+                      {
+                        "target_reps": 10,
+                        "rest_seconds": 90
+                      },
+                      {
+                        "target_reps": 10,
+                        "rest_seconds": 90
+                      },
+                      {
+                        "target_reps": 10,
+                        "rest_seconds": 90
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Pull",
+                "exercises": [
+                  {
+                    "exercise_name": "Deadlift",
+                    "sets": [
+                      {
+                        "target_reps": 5,
+                        "rest_seconds": 180
+                      },
+                      {
+                        "target_reps": 5,
+                        "rest_seconds": 180
+                      },
+                      {
+                        "target_reps": 5,
+                        "rest_seconds": 180
+                      }
+                    ]
+                  },
+                  {
+                    "exercise_name": "Barbell Row",
+                    "sets": [
+                      {
+                        "target_reps": 8,
+                        "rest_seconds": 90
+                      },
+                      {
+                        "target_reps": 8,
+                        "rest_seconds": 90
+                      },
+                      {
+                        "target_reps": 8,
+                        "rest_seconds": 90
+                      },
+                      {
+                        "target_reps": 8,
+                        "rest_seconds": 90
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Legs",
+                "exercises": [
+                  {
+                    "exercise_name": "Squat",
+                    "sets": [
+                      {
+                        "target_reps": 6,
+                        "rest_seconds": 150
+                      },
+                      {
+                        "target_reps": 6,
+                        "rest_seconds": 150
+                      },
+                      {
+                        "target_reps": 6,
+                        "rest_seconds": 150
+                      },
+                      {
+                        "target_reps": 6,
+                        "rest_seconds": 150
+                      }
+                    ]
+                  },
+                  {
+                    "exercise_name": "Leg Press",
+                    "sets": [
+                      {
+                        "target_reps": 12,
+                        "rest_seconds": 90
+                      },
+                      {
+                        "target_reps": 12,
+                        "rest_seconds": 90
+                      },
+                      {
+                        "target_reps": 12,
+                        "rest_seconds": 90
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

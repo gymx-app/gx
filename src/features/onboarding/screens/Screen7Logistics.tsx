@@ -122,7 +122,7 @@ export function Screen7Logistics({ wizardState, setField, onContinue }: Props) {
             />
           ))}
         </div>
-        <FieldHelper text="Morning sessions need a longer warmup — Odin adjusts the warmup protocol automatically." />
+        <FieldHelper text="Morning sessions need a longer warmup." />
       </div>
 
       <WizardCta label="CONTINUE →" disabled={!valid} onTap={onContinue} />

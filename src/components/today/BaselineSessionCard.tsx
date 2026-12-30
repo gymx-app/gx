@@ -30,8 +30,7 @@ interface LoggedSet {
 }
 
 // Shared "Day 0" baseline strength test card — rendered above the programme
-// accordion in ProgrammePreview (post-generation) and in place of today's
-// session on the Today tab when the baseline hasn't been logged yet.
+// in place of today's session on the Today tab when the baseline hasn't been logged yet.
 export default function BaselineSessionCard({
   baselineSession,
   ctaLabel,

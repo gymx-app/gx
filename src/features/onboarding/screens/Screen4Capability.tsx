@@ -106,8 +106,8 @@ export function Screen4Capability({ wizardState, setField, userId, onSaved }: Pr
         className="text-[14px] font-['DM_Sans'] mt-2 mb-6 leading-relaxed"
         style={{ color: colors.muted }}
       >
-        Your fitness level and lifestyle tell Odin how much volume and intensity your body can
-        handle and recover from.
+        Your fitness level and lifestyle show how much volume and intensity your body can handle and
+        recover from.
       </p>
 
       <div className="mb-6">

@@ -9,8 +9,7 @@ import {
   type InBodySourceData,
 } from '../../utils/odinMappers'
 
-// Mirrors buildOdinPayloadFromWizardState (src/features/onboarding/buildOdinPayload.ts)
-// but sources every field from the already-persisted user_profiles/user_health
+// Athlete payload for Odin (exercise swap, progression). Sources every field from the already-persisted user_profiles/user_health
 // rows instead of in-memory wizard state — returning users don't re-enter
 // InBody, goal precision, or baseline strength (all collected at onboarding).
 const GOAL_MAP: Record<string, string> = {

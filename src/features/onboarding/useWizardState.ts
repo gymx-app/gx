@@ -269,7 +269,9 @@ export function useWizardState(): UseWizardStateReturn {
             : prev.injuries,
           last_saved_step: savedStep,
           current_step:
-            savedStep > 0 && !p?.onboarding_completed ? savedStep + 1 : prev.current_step,
+            savedStep > 0 && !p?.onboarding_completed
+              ? Math.min(savedStep + 1, 8)
+              : prev.current_step,
         }
 
         if (inbody) {

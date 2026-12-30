@@ -38,7 +38,7 @@ const Login = memo(function Login() {
     try {
       if (mode === 'signup') {
         await signUp(email, password)
-        setSuccess('Account created! Check your email to confirm, then sign in.')
+        setSuccess('Check your email to confirm, then sign in. Already registered? Just sign in.')
         setMode('login')
       } else {
         const { user } = (await signIn(email, password)) as { user: { id: string } }
@@ -74,7 +74,14 @@ const Login = memo(function Login() {
         </p>
       </div>
 
-      <div className="flex-1 flex flex-col justify-center gap-3">
+      {/* A real form, so Enter submits and password managers recognise it */}
+      <form
+        className="flex-1 flex flex-col justify-center gap-3"
+        onSubmit={(e) => {
+          e.preventDefault()
+          void handleSubmit()
+        }}
+      >
         <Input
           type="email"
           placeholder="Email"
@@ -113,13 +120,13 @@ const Login = memo(function Login() {
                   ? 'Create Account'
                   : 'Sign In'
             }
-            onPress={() => void handleSubmit()}
             disabled={!email || !password}
             loading={submitting}
           />
         </div>
 
         <button
+          type="button"
           onClick={switchMode}
           className="text-[13px] text-muted mt-2 text-center active:text-text transition-colors"
         >
@@ -133,7 +140,7 @@ const Login = memo(function Login() {
             </>
           )}
         </button>
-      </div>
+      </form>
 
       <div className="pb-12" />
     </div>

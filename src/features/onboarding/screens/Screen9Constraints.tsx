@@ -154,7 +154,7 @@ export function Screen9Constraints({
       .from('user_profiles')
       .update({
         onboarding_completed: extra.onboarding_completed,
-        onboarding_step: 8,
+        onboarding_step: 7,
         updated_at: new Date().toISOString(),
       })
       .eq('user_id', userId)
@@ -168,7 +168,7 @@ export function Screen9Constraints({
     setSaving(true)
     setError(null)
 
-    const result = await saveHealthAndProfile({ onboarding_completed: true })
+    const result = await saveHealthAndProfile({ onboarding_completed: isPregnant })
     setSaving(false)
     if (result.error) {
       setError('Failed to save your details. Please try again.')
@@ -178,7 +178,7 @@ export function Screen9Constraints({
     if (isPregnant) {
       onPregnancySaved()
     } else {
-      onSaved(8)
+      onSaved(7)
     }
   }
 
@@ -205,8 +205,8 @@ export function Screen9Constraints({
           className="text-[12px] font-['DM_Sans'] mb-3 leading-relaxed"
           style={{ color: colors.muted }}
         >
-          Select anything that applies. Odin adjusts intensity, avoids contraindicated movements,
-          and programmes around each condition.
+          Select anything that applies, so your training can account for it, and programmes around
+          each condition.
         </p>
         <div className="flex flex-wrap gap-2">
           {medicalOptions.map((opt) => (

@@ -9,8 +9,9 @@ type VariantStyles = { base: CSSProperties; disabled: CSSProperties; loading: CS
 const VARIANTS: Record<ButtonVariant, VariantClasses> = {
   primary: {
     base: 'w-full py-4 text-text font-bold text-[18px] tracking-[2px] active:opacity-80 transition-opacity duration-150',
-    disabled: 'w-full py-4 text-muted pointer-events-none',
-    loading: 'w-full py-4 text-text/70 font-bold text-[18px] animate-pulse pointer-events-none',
+    disabled: 'w-full py-4 text-muted font-bold text-[18px] tracking-[2px] pointer-events-none',
+    loading:
+      'w-full py-4 text-text/70 font-bold text-[18px] tracking-[2px] animate-pulse pointer-events-none',
   },
   secondary: {
     base: 'w-full py-[13px] border border-border text-muted text-[13px] font-bold tracking-[0.5px] active:bg-surface-3 transition-all duration-150',

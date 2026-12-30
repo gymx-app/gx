@@ -51,17 +51,15 @@ export function Screen1Hook({ onContinue }: { onContinue: () => void }) {
 
       <div className="px-6 pb-4">
         <h1 className="font-['Bebas_Neue'] text-[36px] tracking-[1px] text-text leading-[1.05]">
-          YOUR PROGRAMME.
+          YOUR GOAL.
           <br />
-          BUILT BY <span style={{ color: colors.accent }}>AI</span>.
-          <br />
-          BACKED BY SCIENCE.
+          YOUR <span style={{ color: colors.accent }}>PROGRAMME</span>.
         </h1>
         <p
           className="text-[14px] font-['DM_Sans'] mt-4 leading-relaxed"
           style={{ color: colors.muted }}
         >
-          Answer a few questions. Odin builds a personalised training programme in under 60 seconds.
+          Tell us where you are today, then add your programme.json.
         </p>
 
         <button
@@ -75,7 +73,7 @@ export function Screen1Hook({ onContinue }: { onContinue: () => void }) {
             cursor: 'pointer',
           }}
         >
-          LET'S BUILD IT →
+          LET'S START →
         </button>
       </div>
     </div>

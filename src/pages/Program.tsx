@@ -1,5 +1,4 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
-import { useNavigate, useLocation } from 'react-router-dom'
 import TopBar from '../components/layout/TopBar'
 import { colors, radius } from '../styles/tokens'
 import { useAuth } from '../auth/AuthContext'
@@ -23,10 +22,7 @@ import {
 import { applyExerciseSwap } from '../services/exerciseSwap'
 import { updateExerciseInDay } from '../utils/programmeState'
 import { getWeekNumber, toDateStr } from '../utils/programme'
-import GenerateProgrammeView, {
-  type GenerateResult,
-} from '../features/programme/GenerateProgrammeView'
-import ProgrammePreview from '../features/programme/ProgrammePreview'
+import ProgrammeUpload from '../features/programme/ProgrammeUpload'
 import WhyTab from '../features/programme/WhyTab'
 import EvidenceTab from '../features/programme/EvidenceTab'
 import { ProfileCard } from '../components/programme/ProfileCard'
@@ -100,22 +96,7 @@ const DAY_TYPE_COLOR: Record<string, string> = {
 
 export default function Program() {
   const { user } = useAuth()
-  const navigate = useNavigate()
-  const location = useLocation()
   const toast = useToast()
-
-  // OnboardingWizard already saves the generated programme to Supabase
-  // (`programmes`/`programme_config`) before navigating here, so the active
-  // programme is the source of truth. The `previewResult` handed through
-  // router state is only used to render something instantly while the
-  // Supabase check below is in flight — it's a fallback for the initial
-  // render, not a persistence mechanism.
-  const previewFromOnboarding =
-    (location.state as { previewResult?: GenerateResult; alreadySaved?: boolean } | null)
-      ?.previewResult ?? null
-  const alreadySavedFromOnboarding = Boolean(
-    (location.state as { alreadySaved?: boolean } | null)?.alreadySaved
-  )
 
   const [tabState, setTabState] = useState<TabState>('loading')
   const [activeProgramme, setActiveProgramme] = useState<AnyData>(null)
@@ -124,8 +105,6 @@ export default function Program() {
   const [health, setHealth] = useState<UserHealth | null>(null)
   const [currentWeek, setCurrentWeek] = useState<number | null>(null)
   const [hasInbodyScan, setHasInbodyScan] = useState<boolean | null>(null)
-  const [previewResult, setPreviewResult] = useState<GenerateResult | null>(previewFromOnboarding)
-  const [previewAlreadySaved, setPreviewAlreadySaved] = useState(alreadySavedFromOnboarding)
   const [openPhaseIdx, setOpenPhaseIdx] = useState<number | null>(null)
   const [phaseDays, setPhaseDays] = useState<Record<string, AnyData[]>>({})
   const [dayExercises, setDayExercises] = useState<Record<string, AnyData[]>>({})
@@ -141,36 +120,6 @@ export default function Program() {
   const [swapTarget, setSwapTarget] = useState<SwapTarget | null>(null)
   const [justSwappedId, setJustSwappedId] = useState<string | null>(null)
 
-  // Reactively pick up a freshly-generated preview handed off via router state.
-  // AppLayout keeps every tab mounted (display:none), so a later navigate() to
-  // /program with new state (e.g. re-onboarding while this tab is still
-  // mounted) must be picked up here too, not just captured once at first mount.
-  useEffect(() => {
-    const state = location.state as {
-      previewResult?: GenerateResult
-      alreadySaved?: boolean
-    } | null
-    const incoming = state?.previewResult ?? null
-    if (incoming) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
-      setPreviewResult(incoming)
-      setPreviewAlreadySaved(Boolean(state?.alreadySaved))
-      void navigate(location.pathname, { replace: true, state: null })
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [location.state])
-
-  // When the user navigates back to /program with a stale previewResult
-  // (tab stays mounted via display:none), bump checkKey to re-run the check.
-  useEffect(() => {
-    if (location.pathname === '/program' && previewResult !== null) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
-      setCheckKey((k) => k + 1)
-    }
-    // previewResult intentionally omitted — we only want this on pathname change
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [location.pathname])
-
   useEffect(() => {
     if (!user) return
     let cancelled = false
@@ -182,8 +131,6 @@ export default function Program() {
       if (cancelled) return
 
       if (data) {
-        setPreviewResult(null)
-        setPreviewAlreadySaved(false)
         setActiveProgramme(data)
 
         const [phasesRes, profileRes, healthRes, cfgRes, inbodyRes] = await Promise.all([
@@ -243,8 +190,6 @@ export default function Program() {
       } else {
         // No active programme found in Supabase — it's the source of truth,
         // so drop any stale preview rather than trusting router state.
-        setPreviewResult(null)
-        setPreviewAlreadySaved(false)
         setTabState('no_programme')
       }
     }
@@ -451,21 +396,6 @@ export default function Program() {
 
   // ── Loading ──
   if (tabState === 'loading') {
-    // Render the just-generated preview instantly instead of a spinner while
-    // the Supabase active-programme check above confirms it — Supabase (not
-    // this router-state value) is what decides the final tabState.
-    if (previewResult) {
-      return (
-        <>
-          <TopBar title="PROGRAMME" />
-          <ProgrammePreview
-            result={previewResult}
-            alreadySaved={previewAlreadySaved}
-            onRegenerate={() => setPreviewResult(null)}
-          />
-        </>
-      )
-    }
     return (
       <>
         <TopBar title="PROGRAMME" />
@@ -474,24 +404,12 @@ export default function Program() {
     )
   }
 
-  // ── No programme: generate or preview ──
+  // ── No programme: upload one ──
   if (tabState === 'no_programme') {
-    if (previewResult) {
-      return (
-        <>
-          <TopBar title="PROGRAMME" />
-          <ProgrammePreview
-            result={previewResult}
-            alreadySaved={previewAlreadySaved}
-            onRegenerate={() => setPreviewResult(null)}
-          />
-        </>
-      )
-    }
     return (
       <>
         <TopBar title="PROGRAMME" />
-        <GenerateProgrammeView onSuccess={(result) => setPreviewResult(result)} />
+        <ProgrammeUpload onSaved={() => setCheckKey((k) => k + 1)} />
       </>
     )
   }
@@ -905,7 +823,7 @@ export default function Program() {
             })}
           </div>
 
-          {/* Generate New Programme button */}
+          {/* Upload New Programme button */}
           <button
             onClick={() => {
               setConfirmAction('regen')
@@ -921,7 +839,7 @@ export default function Program() {
               cursor: actionLoading ? 'default' : 'pointer',
             }}
           >
-            Generate New Programme
+            Upload New Programme
           </button>
         </div>
       )}
@@ -1232,7 +1150,7 @@ export default function Program() {
                   className="font-['Bebas_Neue'] text-[20px] tracking-[1px] leading-none"
                   style={{ color: colors.text }}
                 >
-                  Generate New Programme
+                  Upload New Programme
                 </p>
                 <p className="text-[12px] font-['DM_Sans'] mt-0.5" style={{ color: colors.error }}>
                   This cannot be undone
@@ -1296,7 +1214,7 @@ export default function Program() {
                     Deleting…
                   </span>
                 ) : (
-                  'Delete & Regenerate'
+                  'Delete & Upload'
                 )}
               </button>
             </div>

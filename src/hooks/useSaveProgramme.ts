@@ -3,7 +3,7 @@ import { supabase } from '../lib/supabase'
 import { hydrateProgramme } from '../services/programmeHydrator'
 
 interface SaveParams {
-  odinResult: Record<string, unknown>
+  programmeJson: Record<string, unknown>
   userId: string
   goal: string
   equipment: string
@@ -38,21 +38,18 @@ export function useSaveProgramme(): UseSaveProgrammeReturn {
       success: boolean
       programmeId?: string
     }> => {
-      const { odinResult, userId, goal, equipment, startDate } = params
+      const { programmeJson, userId, goal, equipment, startDate } = params
       setSaving(true)
       setError(null)
 
       try {
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        const data = odinResult as any
-        // V2: data.programme.phases — programme metadata lives in data.programme.programme
+        const data = programmeJson as any
         const programmeMeta = data?.programme?.programme ?? data?.programme ?? {}
         const phases = data?.programme?.phases ?? []
 
         const goalType = VALID_GOALS.includes(goal) ? goal : 'general_fitness'
         const equipType = VALID_EQUIP.includes(equipment) ? equipment : 'full_gym'
-        const baselineSession = data?.baseline_session ?? null
-
         // 1. Deactivate existing active programmes
         await supabase
           .from('programmes')
@@ -73,9 +70,7 @@ export function useSaveProgramme(): UseSaveProgrammeReturn {
           goal_type: goalType as any,
           // eslint-disable-next-line @typescript-eslint/no-explicit-any
           equipment: equipType as any,
-          created_by_ai: true,
-          ai_model: data?.planner_version ?? 'ai_agent_v1',
-          ai_prompt: JSON.stringify(odinResult),
+          created_by_ai: false,
           programme_data: data,
           is_active: true,
           available_days: null,
@@ -83,25 +78,11 @@ export function useSaveProgramme(): UseSaveProgrammeReturn {
           started_at: startDate,
         }
 
-        let { data: inserted, error: insertError } = await supabase
+        const { data: inserted, error: insertError } = await supabase
           .from('programmes')
-          .insert({ ...baseInsert, baseline_session: baselineSession })
+          .insert(baseInsert)
           .select('id')
           .single()
-
-        // `baseline_session` column may not exist yet if the migration adding it
-        // hasn't been applied to this Supabase project — fall back to saving
-        // without it rather than failing the whole programme save.
-        if (insertError?.code === '42703') {
-          console.warn(
-            '[GX] programmes.baseline_session column missing — saving programme without it. Apply supabase/migrations/20260702200000_add_baseline_session_to_programmes.sql'
-          )
-          ;({ data: inserted, error: insertError } = await supabase
-            .from('programmes')
-            .insert(baseInsert)
-            .select('id')
-            .single())
-        }
 
         if (insertError || !inserted) {
           setError(insertError?.message ?? 'Failed to create programme')
@@ -110,9 +91,10 @@ export function useSaveProgramme(): UseSaveProgrammeReturn {
         }
 
         // 3. Hydrate child tables (phases → days → exercises)
-        // Pass the full odinResult so hydrator can navigate odinResult.programme.phases
         const hydrateResult = await hydrateProgramme(inserted.id, data, userId)
         if (!hydrateResult.success) {
+          // don't leave a half-empty programme active
+          await supabase.from('programmes').delete().eq('id', inserted.id)
           setError(hydrateResult.error ?? 'Failed to populate programme structure')
           setSaving(false)
           return { success: false }

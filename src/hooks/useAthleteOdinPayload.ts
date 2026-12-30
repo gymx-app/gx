@@ -8,9 +8,8 @@ import {
 } from '../features/programme/buildReturningUserOdinPayload'
 
 // Fetches exactly what buildReturningUserOdinPayload needs (profile, health,
-// latest InBody) and builds the AthleteInputV2-shaped payload — the same
-// construction GenerateProgrammeView.tsx uses for programme generation, so
-// any other caller needing an "athlete" payload for Odin (e.g. exercise
+// latest InBody) and builds the AthleteInputV2-shaped payload, so that
+// any caller needing an "athlete" payload for Odin (e.g. exercise
 // swap) sends the identical shape rather than a hand-rolled subset.
 // `enabled` defers the fetch until actually needed — a caller that mounts
 // this unconditionally (e.g. a sheet that's usually closed) shouldn't hit
