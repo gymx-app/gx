@@ -12,7 +12,7 @@
                 "title": "Push",
                 "exercises": [
                   {
-                    "exercise_name": "Bench Press",
+                    "exercise_name": "Barbell Bench Press",
                     "sets": [
                       {
                         "target_reps": 8,
@@ -33,7 +33,7 @@
                     ]
                   },
                   {
-                    "exercise_name": "Overhead Press",
+                    "exercise_name": "Barbell Overhead Press",
                     "sets": [
                       {
                         "target_reps": 10,
@@ -55,7 +55,7 @@
                 "title": "Pull",
                 "exercises": [
                   {
-                    "exercise_name": "Deadlift",
+                    "exercise_name": "Barbell Deadlift",
                     "sets": [
                       {
                         "target_reps": 5,
@@ -72,7 +72,7 @@
                     ]
                   },
                   {
-                    "exercise_name": "Barbell Row",
+                    "exercise_name": "Barbell Bent-Over Row",
                     "sets": [
                       {
                         "target_reps": 8,
@@ -98,7 +98,7 @@
                 "title": "Legs",
                 "exercises": [
                   {
-                    "exercise_name": "Squat",
+                    "exercise_name": "Barbell Back Squat",
                     "sets": [
                       {
                         "target_reps": 6,
@@ -119,7 +119,7 @@
                     ]
                   },
                   {
-                    "exercise_name": "Leg Press",
+                    "exercise_name": "Machine Leg Press",
                     "sets": [
                       {
                         "target_reps": 12,

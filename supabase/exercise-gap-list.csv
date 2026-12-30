@@ -1,0 +1,125 @@
+equipment_group,name,movement_pattern,primary_muscle
+barbell,Barbell Sumo Squat,squat,quadriceps
+barbell,Barbell Pause Squat,squat,quadriceps
+barbell,Barbell Hack Squat,squat,quadriceps
+barbell,Barbell Overhead Squat,squat,quadriceps
+barbell,Barbell Bulgarian Split Squat,squat,quadriceps
+barbell,Barbell Split Squat,squat,quadriceps
+barbell,Barbell Step-Up,squat,quadriceps
+barbell,Barbell Reverse Lunge,squat,glutes
+barbell,Barbell Glute Bridge,hinge,glutes
+barbell,Barbell Sumo Romanian Deadlift,hinge,hamstrings
+barbell,Barbell Block Pull,hinge,glutes
+barbell,Barbell Reverse-Grip Row,horizontal_pull,lats
+barbell,Barbell Yates Row,horizontal_pull,upper_back
+barbell,Barbell Incline Row,horizontal_pull,upper_back
+barbell,Barbell Pause Bench Press,horizontal_push,chest
+barbell,Barbell Reverse-Grip Bench Press,horizontal_push,chest
+barbell,Barbell Board Press,horizontal_push,triceps
+barbell,Barbell Pin Press,horizontal_push,triceps
+barbell,Barbell Seated Overhead Press,vertical_push,front_delts
+barbell,Barbell Upright Row,shoulder_abduction,side_delts
+barbell,Barbell Front Raise,shoulder_abduction,front_delts
+barbell,Barbell Rear Delt Row,horizontal_pull,rear_delts
+barbell,Barbell Spider Curl,elbow_flexion,biceps
+barbell,Barbell Reverse Wrist Curl,elbow_flexion,forearms
+barbell,Barbell Overhead Triceps Extension,elbow_extension,triceps
+barbell,Barbell Standing Calf Raise,calf_raise,calves
+barbell,Barbell Seated Calf Raise,calf_raise,calves
+barbell,Barbell Rollout,core_anti_extension,abdominals
+dumbbell,Dumbbell Front Squat,squat,quadriceps
+dumbbell,Dumbbell Sumo Squat,squat,glutes
+dumbbell,Dumbbell Forward Lunge,squat,quadriceps
+dumbbell,Dumbbell Curtsy Lunge,squat,glutes
+dumbbell,Dumbbell Deadlift,hinge,glutes
+dumbbell,Dumbbell Stiff-Leg Deadlift,hinge,hamstrings
+dumbbell,Dumbbell Glute Bridge,hinge,glutes
+dumbbell,Dumbbell Neutral-Grip Bench Press,horizontal_push,chest
+dumbbell,Dumbbell Incline Squeeze Press,horizontal_push,chest
+dumbbell,Dumbbell Decline Fly,horizontal_push,chest
+dumbbell,Dumbbell Tate Press,elbow_extension,triceps
+dumbbell,Dumbbell Push Press,vertical_push,front_delts
+dumbbell,Dumbbell Cuban Press,vertical_push,rear_delts
+dumbbell,Dumbbell Seated Lateral Raise,shoulder_abduction,side_delts
+dumbbell,Dumbbell Lean-Away Lateral Raise,shoulder_abduction,side_delts
+dumbbell,Dumbbell Renegade Row,horizontal_pull,lats
+dumbbell,Dumbbell Seated Curl,elbow_flexion,biceps
+dumbbell,Dumbbell Cross-Body Hammer Curl,elbow_flexion,biceps
+dumbbell,Dumbbell Preacher Curl,elbow_flexion,biceps
+dumbbell,Dumbbell Seated Overhead Triceps Extension,elbow_extension,triceps
+dumbbell,Dumbbell Standing Calf Raise,calf_raise,calves
+dumbbell,Dumbbell Russian Twist,core_anti_rotation,obliques
+cable,Cable Crossover High-to-Low,horizontal_push,chest
+cable,Cable Incline Fly,horizontal_push,chest
+cable,Cable Single-Arm Chest Press,horizontal_push,chest
+cable,Cable Lat Prayer,vertical_pull,lats
+cable,Cable Single-Arm Straight-Arm Pulldown,vertical_pull,lats
+cable,Cable Y-Raise,shoulder_abduction,side_delts
+cable,Cable Shoulder Press,vertical_push,front_delts
+cable,Cable Preacher Curl,elbow_flexion,biceps
+cable,Cable Hammer Curl,elbow_flexion,biceps
+cable,Cable Reverse Curl,elbow_flexion,forearms
+cable,Cable Reverse-Grip Pressdown,elbow_extension,triceps
+cable,Cable V-Bar Pressdown,elbow_extension,triceps
+cable,Cable Triceps Kickback,elbow_extension,triceps
+cable,Cable Goblet Squat,squat,quadriceps
+cable,Cable Romanian Deadlift,hinge,hamstrings
+cable,Cable Lying Leg Curl,knee_flexion_isolation,hamstrings
+cable,Cable Calf Raise,calf_raise,calves
+cable,Cable Side Bend,core_flexion,obliques
+cable,Cable Reverse Crunch,core_flexion,abdominals
+machine,Machine Seated Calf Press,calf_raise,calves
+machine,Machine Donkey Calf Raise,calf_raise,calves
+machine,Machine Glute Kickback,hinge,glutes
+machine,Machine Back Extension,core_extension,spinal_erectors
+machine,Machine Glute-Ham Raise,knee_flexion_isolation,hamstrings
+machine,Machine Single-Leg Press,squat,quadriceps
+machine,Machine High Row,vertical_pull,lats
+machine,Machine Low Row,horizontal_pull,lats
+machine,Machine Iso-Lateral Row,horizontal_pull,lats
+machine,Machine Biceps Curl,elbow_flexion,biceps
+machine,Machine Triceps Dip,elbow_extension,triceps
+machine,Machine Rotary Torso,core_anti_rotation,obliques
+machine,Machine Iso-Lateral Chest Press,horizontal_push,chest
+machine,Smith Machine Front Squat,squat,quadriceps
+machine,Smith Machine Lunge,squat,glutes
+machine,Smith Machine Close-Grip Bench Press,horizontal_push,triceps
+machine,Smith Machine Decline Press,horizontal_push,chest
+machine,Smith Machine Shrug,vertical_pull,upper_back
+machine,Smith Machine Upright Row,shoulder_abduction,side_delts
+kettlebell,Kettlebell Front Squat,squat,quadriceps
+kettlebell,Kettlebell Sumo Deadlift,hinge,glutes
+kettlebell,Kettlebell Romanian Deadlift,hinge,hamstrings
+kettlebell,Kettlebell Single-Arm Swing,hinge,glutes
+kettlebell,Kettlebell High Pull,hinge,upper_back
+kettlebell,Kettlebell Reverse Lunge,squat,glutes
+kettlebell,Kettlebell Walking Lunge,squat,quadriceps
+kettlebell,Kettlebell Bulgarian Split Squat,squat,quadriceps
+kettlebell,Kettlebell Floor Press,horizontal_push,chest
+kettlebell,Kettlebell Gorilla Row,horizontal_pull,lats
+kettlebell,Kettlebell Push Press,vertical_push,front_delts
+kettlebell,Kettlebell Thruster,squat,quadriceps
+kettlebell,Kettlebell Halo,mobility,side_delts
+kettlebell,Kettlebell Curl,elbow_flexion,biceps
+kettlebell,Kettlebell Overhead Triceps Extension,elbow_extension,triceps
+kettlebell,Kettlebell Suitcase Carry,carry,obliques
+other,Trap Bar Jump,squat,quadriceps
+other,EZ Bar Curl,elbow_flexion,biceps
+other,EZ Bar Preacher Curl,elbow_flexion,biceps
+other,EZ Bar Reverse Curl,elbow_flexion,forearms
+other,Landmine Row,horizontal_pull,lats
+other,Landmine Romanian Deadlift Single-Leg,hinge,hamstrings
+other,Plate Front Raise,shoulder_abduction,front_delts
+other,Weighted Sit-Up,core_flexion,abdominals
+other,Hanging Knee Raise,core_flexion,abdominals
+other,Bench Dip,elbow_extension,triceps
+other,Close-Grip Push-Up,horizontal_push,triceps
+other,Wide Push-Up,horizontal_push,chest
+other,Scapular Pull-Up,vertical_pull,upper_back
+other,Wall Sit,squat,quadriceps
+other,Cossack Squat,squat,adductors
+other,Frog Pump,hinge,glutes
+other,Burpee,squat,quadriceps
+other,Resistance Band Squat,squat,quadriceps
+other,Resistance Band Chest Press,horizontal_push,chest
+other,Resistance Band Overhead Press,vertical_push,front_delts
