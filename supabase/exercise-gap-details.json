@@ -1,0 +1,7163 @@
+[
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 10,
+   "min": 3
+  },
+  "default_rest_seconds": {
+   "max": 240,
+   "min": 120
+  },
+  "difficulty": "advanced",
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 5,
+   "grip": 1,
+   "local": 4,
+   "systemic": 5
+  },
+  "id": "barbell_sumo_squat",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 3,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 5,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 5,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Barbell Sumo Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "spinal_erectors",
+   "abdominals"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "squat_loaded",
+  "based_on": "Barbell Back Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 10,
+   "min": 3
+  },
+  "default_rest_seconds": {
+   "max": 240,
+   "min": 120
+  },
+  "difficulty": "advanced",
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 5,
+   "grip": 1,
+   "local": 4,
+   "systemic": 5
+  },
+  "id": "barbell_pause_squat",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 3,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 5,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 5,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Barbell Pause Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "spinal_erectors",
+   "abdominals"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "squat_loaded",
+  "based_on": "Barbell Back Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 10,
+   "min": 3
+  },
+  "default_rest_seconds": {
+   "max": 240,
+   "min": 120
+  },
+  "difficulty": "advanced",
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 5,
+   "grip": 1,
+   "local": 4,
+   "systemic": 5
+  },
+  "id": "barbell_hack_squat",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 3,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 5,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 5,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Barbell Hack Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "spinal_erectors",
+   "abdominals"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "squat_loaded",
+  "based_on": "Barbell Back Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 8,
+   "min": 3
+  },
+  "default_rest_seconds": {
+   "max": 240,
+   "min": 120
+  },
+  "difficulty": "advanced",
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 4,
+   "grip": 2,
+   "local": 4,
+   "systemic": 5
+  },
+  "id": "barbell_overhead_squat",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 4,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 4,
+   "high_wrist_extension": 2,
+   "loaded_deep_knee_flexion": 5,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 3,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Barbell Overhead Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "abdominals",
+   "upper_back",
+   "spinal_erectors"
+  ],
+  "skill_demand": 5,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "squat_loaded",
+  "based_on": "Barbell Front Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell",
+   "bench",
+   "rack"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 2,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "barbell_bulgarian_split_squat",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 3,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 4,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 5,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Barbell Bulgarian Split Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "adductors",
+   "calves"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 5,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Dumbbell Bulgarian Split Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "barbell_split_squat",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 4,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Barbell Split Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Dumbbell Split Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "barbell_step_up",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 5,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Barbell Step-Up",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "calves"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Dumbbell Step-Up"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 180,
+   "min": 90
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 3,
+   "grip": 1,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "barbell_reverse_lunge",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 3,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 4,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 5,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Barbell Reverse Lunge",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "adductors",
+   "calves"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Barbell Forward Lunge"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 0,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "barbell_glute_bridge",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 2,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Barbell Glute Bridge",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "quadriceps"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "hip_thrust",
+  "based_on": "Barbell Hip Thrust"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 8,
+   "min": 2
+  },
+  "default_rest_seconds": {
+   "max": 300,
+   "min": 150
+  },
+  "difficulty": "advanced",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 4,
+   "grip": 4,
+   "local": 4,
+   "systemic": 5
+  },
+  "id": "barbell_sumo_romanian_deadlift",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 3,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 4,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 4
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Barbell Sumo Romanian Deadlift",
+  "primary_muscles": [
+   "hamstrings"
+  ],
+  "secondary_muscles": [
+   "adductors",
+   "spinal_erectors",
+   "forearms"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "hinge_loaded",
+  "based_on": "Barbell Sumo Deadlift"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 8,
+   "min": 3
+  },
+  "default_rest_seconds": {
+   "max": 240,
+   "min": 120
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 3,
+   "grip": 5,
+   "local": 3,
+   "systemic": 4
+  },
+  "id": "barbell_block_pull",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 3,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 3
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Barbell Block Pull",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "spinal_erectors",
+   "upper_back",
+   "forearms"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "hinge_loaded",
+  "based_on": "Barbell Rack Pull"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 180,
+   "min": 90
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 4,
+   "grip": 4,
+   "local": 4,
+   "systemic": 4
+  },
+  "id": "barbell_reverse_grip_row",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 3,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 4
+  },
+  "movement_patterns": [
+   "horizontal_pull"
+  ],
+  "name": "Barbell Reverse-Grip Row",
+  "primary_muscles": [
+   "lats"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "rear_delts",
+   "spinal_erectors",
+   "forearms"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_pull_loaded",
+  "based_on": "Barbell Bent-Over Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 180,
+   "min": 90
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 4,
+   "grip": 4,
+   "local": 4,
+   "systemic": 4
+  },
+  "id": "barbell_yates_row",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 3,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 4
+  },
+  "movement_patterns": [
+   "horizontal_pull"
+  ],
+  "name": "Barbell Yates Row",
+  "primary_muscles": [
+   "upper_back"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "rear_delts",
+   "spinal_erectors",
+   "forearms"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_pull_loaded",
+  "based_on": "Barbell Bent-Over Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 0,
+   "grip": 3,
+   "local": 3,
+   "systemic": 2
+  },
+  "id": "barbell_incline_row",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_pull"
+  ],
+  "name": "Barbell Incline Row",
+  "primary_muscles": [
+   "upper_back"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "rear_delts"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "horizontal_pull_loaded",
+  "based_on": "Chest-Supported Dumbbell Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 3
+  },
+  "default_rest_seconds": {
+   "max": 240,
+   "min": 90
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 2,
+   "local": 4,
+   "systemic": 4
+  },
+  "id": "barbell_pause_bench_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 4,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 4,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Barbell Pause Bench Press",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_push_loaded",
+  "based_on": "Barbell Bench Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 3
+  },
+  "default_rest_seconds": {
+   "max": 240,
+   "min": 90
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 2,
+   "local": 4,
+   "systemic": 4
+  },
+  "id": "barbell_reverse_grip_bench_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 4,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 4,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Barbell Reverse-Grip Bench Press",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_push_loaded",
+  "based_on": "Barbell Bench Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 10,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 180,
+   "min": 90
+  },
+  "difficulty": "advanced",
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 2,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "barbell_board_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 1,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 4,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Barbell Board Press",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "horizontal_push_loaded",
+  "based_on": "Barbell Floor Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 180,
+   "min": 90
+  },
+  "difficulty": "advanced",
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 2,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "barbell_pin_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 2,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 5,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Barbell Pin Press",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [
+   "chest",
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "elbow_extension",
+  "based_on": "Barbell Close-Grip Bench Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 10,
+   "min": 3
+  },
+  "default_rest_seconds": {
+   "max": 210,
+   "min": 90
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 3,
+   "grip": 2,
+   "local": 3,
+   "systemic": 4
+  },
+  "id": "barbell_seated_overhead_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 4,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 3,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 5,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_push"
+  ],
+  "name": "Barbell Seated Overhead Press",
+  "primary_muscles": [
+   "front_delts"
+  ],
+  "secondary_muscles": [
+   "side_delts",
+   "upper_back",
+   "abdominals"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "vertical_push_loaded",
+  "based_on": "Barbell Overhead Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "barbell_upright_row",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 4,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "shoulder_abduction"
+  ],
+  "name": "Barbell Upright Row",
+  "primary_muscles": [
+   "side_delts"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "front_delts"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "shoulder_abduction",
+  "based_on": "Cable Upright Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "barbell_front_raise",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 2,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "shoulder_abduction"
+  ],
+  "name": "Barbell Front Raise",
+  "primary_muscles": [
+   "front_delts"
+  ],
+  "secondary_muscles": [
+   "side_delts"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "shoulder_abduction",
+  "based_on": "Cable Front Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 10,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 180,
+   "min": 90
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 3,
+   "grip": 4,
+   "local": 4,
+   "systemic": 4
+  },
+  "id": "barbell_rear_delt_row",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 3,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 4
+  },
+  "movement_patterns": [
+   "horizontal_pull"
+  ],
+  "name": "Barbell Rear Delt Row",
+  "primary_muscles": [
+   "rear_delts"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "spinal_erectors",
+   "forearms"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_pull_loaded",
+  "based_on": "Barbell Pendlay Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 0,
+   "grip": 2,
+   "local": 2,
+   "systemic": 1
+  },
+  "id": "barbell_spider_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 4,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "Barbell Spider Curl",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "EZ Bar Spider Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 25,
+   "min": 12
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "barbell_reverse_wrist_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 2,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "Barbell Reverse Wrist Curl",
+  "primary_muscles": [
+   "forearms"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "forearm_isolation",
+  "based_on": "Barbell Wrist Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 0,
+   "grip": 1,
+   "local": 2,
+   "systemic": 1
+  },
+  "id": "barbell_overhead_triceps_extension",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 4,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 2,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_extension"
+  ],
+  "name": "Barbell Overhead Triceps Extension",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "elbow_extension",
+  "based_on": "EZ Bar Overhead Triceps Extension"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 25,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "barbell_standing_calf_raise",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "calf_raise"
+  ],
+  "name": "Barbell Standing Calf Raise",
+  "primary_muscles": [
+   "calves"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "calf_raise",
+  "based_on": "Standing Calf Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 25,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "barbell_seated_calf_raise",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "calf_raise"
+  ],
+  "name": "Barbell Seated Calf Raise",
+  "primary_muscles": [
+   "calves"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "calf_raise",
+  "based_on": "Seated Machine Calf Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "advanced",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "barbell_rollout",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 3,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 2,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "core_anti_extension"
+  ],
+  "name": "Barbell Rollout",
+  "primary_muscles": [
+   "abdominals"
+  ],
+  "secondary_muscles": [
+   "lats",
+   "front_delts"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 5,
+  "status": "active",
+  "substitution_group": "core_anti_extension",
+  "based_on": "Ab Wheel Rollout"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_front_squat",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Dumbbell Front Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "adductors",
+   "abdominals"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "squat_loaded",
+  "based_on": "Dumbbell Goblet Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_sumo_squat",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Dumbbell Sumo Squat",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "adductors",
+   "abdominals"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "squat_loaded",
+  "based_on": "Dumbbell Goblet Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_forward_lunge",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 5,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Dumbbell Forward Lunge",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "calves"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Dumbbell Reverse Lunge"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_curtsy_lunge",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 5,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Dumbbell Curtsy Lunge",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "calves"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Dumbbell Reverse Lunge"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 3,
+   "local": 3,
+   "systemic": 3
+  },
+  "id": "dumbbell_deadlift",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 2,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 4
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Dumbbell Deadlift",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "spinal_erectors",
+   "forearms"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "hinge_loaded",
+  "based_on": "Dumbbell Romanian Deadlift"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 3,
+   "local": 3,
+   "systemic": 3
+  },
+  "id": "dumbbell_stiff_leg_deadlift",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 2,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 4
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Dumbbell Stiff-Leg Deadlift",
+  "primary_muscles": [
+   "hamstrings"
+  ],
+  "secondary_muscles": [
+   "spinal_erectors",
+   "forearms"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "hinge_loaded",
+  "based_on": "Dumbbell Romanian Deadlift"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_glute_bridge",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Dumbbell Glute Bridge",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "quadriceps"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "hip_thrust",
+  "based_on": "Dumbbell Hip Thrust"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_neutral_grip_bench_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 3,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Dumbbell Neutral-Grip Bench Press",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_push_loaded",
+  "based_on": "Dumbbell Bench Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_incline_squeeze_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 2,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 2,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Dumbbell Incline Squeeze Press",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "horizontal_push_loaded",
+  "based_on": "Dumbbell Squeeze Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_decline_fly",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 4,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Dumbbell Decline Fly",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "front_delts"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "chest_fly",
+  "based_on": "Dumbbell Fly"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_tate_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 4,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 2,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_extension"
+  ],
+  "name": "Dumbbell Tate Press",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "elbow_extension",
+  "based_on": "Dumbbell Skull Crusher"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 2,
+   "local": 3,
+   "systemic": 3
+  },
+  "id": "dumbbell_push_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 4,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_push"
+  ],
+  "name": "Dumbbell Push Press",
+  "primary_muscles": [
+   "front_delts"
+  ],
+  "secondary_muscles": [
+   "side_delts",
+   "upper_back"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "vertical_push_loaded",
+  "based_on": "Dumbbell Overhead Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 2,
+   "local": 3,
+   "systemic": 3
+  },
+  "id": "dumbbell_cuban_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 4,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_push"
+  ],
+  "name": "Dumbbell Cuban Press",
+  "primary_muscles": [
+   "rear_delts"
+  ],
+  "secondary_muscles": [
+   "side_delts",
+   "upper_back"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "vertical_push_loaded",
+  "based_on": "Dumbbell Overhead Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_seated_lateral_raise",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 3,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "shoulder_abduction"
+  ],
+  "name": "Dumbbell Seated Lateral Raise",
+  "primary_muscles": [
+   "side_delts"
+  ],
+  "secondary_muscles": [
+   "upper_back"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "shoulder_abduction",
+  "based_on": "Dumbbell Lateral Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_lean_away_lateral_raise",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 3,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "shoulder_abduction"
+  ],
+  "name": "Dumbbell Lean-Away Lateral Raise",
+  "primary_muscles": [
+   "side_delts"
+  ],
+  "secondary_muscles": [
+   "upper_back"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "shoulder_abduction",
+  "based_on": "Dumbbell Lateral Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 3,
+   "local": 3,
+   "systemic": 2
+  },
+  "id": "dumbbell_renegade_row",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 2
+  },
+  "movement_patterns": [
+   "horizontal_pull"
+  ],
+  "name": "Dumbbell Renegade Row",
+  "primary_muscles": [
+   "lats"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "rear_delts",
+   "forearms"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_pull_loaded",
+  "based_on": "One-Arm Dumbbell Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_seated_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 2,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 4,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "Dumbbell Seated Curl",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Dumbbell Incline Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_cross_body_hammer_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "Dumbbell Cross-Body Hammer Curl",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Dumbbell Hammer Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_preacher_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 4,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "Dumbbell Preacher Curl",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Machine Preacher Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_seated_overhead_triceps_extension",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 4,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 3,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_extension"
+  ],
+  "name": "Dumbbell Seated Overhead Triceps Extension",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "elbow_extension",
+  "based_on": "Dumbbell Overhead Triceps Extension"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 25,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_standing_calf_raise",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "calf_raise"
+  ],
+  "name": "Dumbbell Standing Calf Raise",
+  "primary_muscles": [
+   "calves"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "calf_raise",
+  "based_on": "Standing Calf Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 25,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "dumbbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "dumbbell_russian_twist",
+  "laterality": "alternating",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 2,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "core_anti_rotation"
+  ],
+  "name": "Dumbbell Russian Twist",
+  "primary_muscles": [
+   "obliques"
+  ],
+  "secondary_muscles": [
+   "abdominals"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "core_anti_rotation",
+  "based_on": "Russian Twist"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_crossover_high_to_low",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 3,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Cable Crossover High-to-Low",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "front_delts"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "chest_fly",
+  "based_on": "Cable Fly"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_incline_fly",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 3,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Cable Incline Fly",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "front_delts"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "chest_fly",
+  "based_on": "Cable Fly"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_single_arm_chest_press",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 2,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Cable Single-Arm Chest Press",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_push_loaded",
+  "based_on": "Cable Chest Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_lat_prayer",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 2,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_pull"
+  ],
+  "name": "Cable Lat Prayer",
+  "primary_muscles": [
+   "lats"
+  ],
+  "secondary_muscles": [
+   "triceps",
+   "abdominals"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "vertical_pull_cable",
+  "based_on": "Cable Straight-Arm Pulldown"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_single_arm_straight_arm_pulldown",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 2,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_pull"
+  ],
+  "name": "Cable Single-Arm Straight-Arm Pulldown",
+  "primary_muscles": [
+   "lats"
+  ],
+  "secondary_muscles": [
+   "triceps",
+   "abdominals"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "vertical_pull_cable",
+  "based_on": "Cable Straight-Arm Pulldown"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_y_raise",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 3,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "shoulder_abduction"
+  ],
+  "name": "Cable Y-Raise",
+  "primary_muscles": [
+   "side_delts"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "shoulder_abduction",
+  "based_on": "Single-Arm Cable Lateral Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_shoulder_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 3,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_push"
+  ],
+  "name": "Cable Shoulder Press",
+  "primary_muscles": [
+   "front_delts"
+  ],
+  "secondary_muscles": [
+   "side_delts"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "vertical_push_machine",
+  "based_on": "Machine Shoulder Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_preacher_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "Cable Preacher Curl",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Cable Biceps Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_hammer_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "Cable Hammer Curl",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Cable Rope Hammer Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_reverse_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "Cable Reverse Curl",
+  "primary_muscles": [
+   "forearms"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Cable EZ-Bar Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_reverse_grip_pressdown",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_extension"
+  ],
+  "name": "Cable Reverse-Grip Pressdown",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_extension",
+  "based_on": "Cable Triceps Pressdown"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_v_bar_pressdown",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_extension"
+  ],
+  "name": "Cable V-Bar Pressdown",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_extension",
+  "based_on": "Cable Triceps Pressdown"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_triceps_kickback",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_extension"
+  ],
+  "name": "Cable Triceps Kickback",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_extension",
+  "based_on": "Cable Single-Arm Triceps Pressdown"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_goblet_squat",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Cable Goblet Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "adductors",
+   "abdominals"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "squat_loaded",
+  "based_on": "Dumbbell Goblet Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_romanian_deadlift",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 3
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Cable Romanian Deadlift",
+  "primary_muscles": [
+   "hamstrings"
+  ],
+  "secondary_muscles": [
+   "spinal_erectors"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "hinge_cable",
+  "based_on": "Cable Pull Through"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_lying_leg_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 1,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "knee_flexion_isolation"
+  ],
+  "name": "Cable Lying Leg Curl",
+  "primary_muscles": [
+   "hamstrings"
+  ],
+  "secondary_muscles": [
+   "calves"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "knee_flexion_machine",
+  "based_on": "Lying Leg Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 0,
+   "local": 3,
+   "systemic": 1
+  },
+  "id": "cable_calf_raise",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 3,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 2,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "calf_raise"
+  ],
+  "name": "Cable Calf Raise",
+  "primary_muscles": [
+   "calves"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "calf_raise",
+  "based_on": "Standing Machine Calf Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_side_bend",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 2,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "core_flexion"
+  ],
+  "name": "Cable Side Bend",
+  "primary_muscles": [
+   "obliques"
+  ],
+  "secondary_muscles": [
+   "abdominals"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "core_flexion_cable",
+  "based_on": "Dumbbell Side Bend"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "cable"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cable_reverse_crunch",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 3,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "core_flexion"
+  ],
+  "name": "Cable Reverse Crunch",
+  "primary_muscles": [
+   "abdominals"
+  ],
+  "secondary_muscles": [
+   "obliques"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "core_flexion",
+  "based_on": "Cable Crunch"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 25,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "machine_seated_calf_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "calf_raise"
+  ],
+  "name": "Machine Seated Calf Press",
+  "primary_muscles": [
+   "calves"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "calf_raise",
+  "based_on": "Seated Machine Calf Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 25,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 0,
+   "local": 3,
+   "systemic": 1
+  },
+  "id": "machine_donkey_calf_raise",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 3,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "calf_raise"
+  ],
+  "name": "Machine Donkey Calf Raise",
+  "primary_muscles": [
+   "calves"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "calf_raise",
+  "based_on": "Donkey Calf Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "machine_glute_kickback",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 2,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Machine Glute Kickback",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "hamstrings"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "glute_isolation",
+  "based_on": "Cable Glute Kickback"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "machine_back_extension",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 2,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 3
+  },
+  "movement_patterns": [
+   "core_extension"
+  ],
+  "name": "Machine Back Extension",
+  "primary_muscles": [
+   "spinal_erectors"
+  ],
+  "secondary_muscles": [
+   "hamstrings"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "core_extension",
+  "based_on": "Back Extension"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "advanced",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 0,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "machine_glute_ham_raise",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "knee_flexion_isolation"
+  ],
+  "name": "Machine Glute-Ham Raise",
+  "primary_muscles": [
+   "hamstrings"
+  ],
+  "secondary_muscles": [
+   "spinal_erectors",
+   "calves"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "knee_flexion_machine",
+  "based_on": "Glute-Ham Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 0,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "machine_single_leg_press",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 4,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Machine Single-Leg Press",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "squat_machine",
+  "based_on": "Machine Leg Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "machine_high_row",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 3,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 2,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_pull"
+  ],
+  "name": "Machine High Row",
+  "primary_muscles": [
+   "lats"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "upper_back",
+   "forearms"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "vertical_pull_cable",
+  "based_on": "Lat Pulldown"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "machine_low_row",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 2,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_pull"
+  ],
+  "name": "Machine Low Row",
+  "primary_muscles": [
+   "lats"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "rear_delts"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "horizontal_pull_machine",
+  "based_on": "Machine Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "machine_iso_lateral_row",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 2,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_pull"
+  ],
+  "name": "Machine Iso-Lateral Row",
+  "primary_muscles": [
+   "lats"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "rear_delts"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "horizontal_pull_machine",
+  "based_on": "Machine Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "machine_biceps_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 4,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "Machine Biceps Curl",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Machine Preacher Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "machine_triceps_dip",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 3,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_extension"
+  ],
+  "name": "Machine Triceps Dip",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [
+   "front_delts"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_extension",
+  "based_on": "Machine Assisted Dip"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "machine_rotary_torso",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "core_anti_rotation"
+  ],
+  "name": "Machine Rotary Torso",
+  "primary_muscles": [
+   "obliques"
+  ],
+  "secondary_muscles": [
+   "abdominals",
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "core_anti_rotation",
+  "based_on": "Cable Woodchop"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "machine_iso_lateral_chest_press",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Machine Iso-Lateral Chest Press",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "horizontal_push_machine",
+  "based_on": "Machine Chest Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 180,
+   "min": 90
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "smith_machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 3,
+   "grip": 0,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "smith_machine_front_squat",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 3,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 4,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Smith Machine Front Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "squat_machine",
+  "based_on": "Smith Machine Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "smith_machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 0,
+   "local": 3,
+   "systemic": 2
+  },
+  "id": "smith_machine_lunge",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 4,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Smith Machine Lunge",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Smith Machine Split Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "smith_machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "smith_machine_close_grip_bench_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 3,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Smith Machine Close-Grip Bench Press",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [
+   "front_delts"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "horizontal_push_machine",
+  "based_on": "Smith Machine Bench Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "smith_machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "smith_machine_decline_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 3,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Smith Machine Decline Press",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "horizontal_push_machine",
+  "based_on": "Smith Machine Bench Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "smith_machine"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 4,
+   "local": 3,
+   "systemic": 2
+  },
+  "id": "smith_machine_shrug",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 2,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_pull"
+  ],
+  "name": "Smith Machine Shrug",
+  "primary_muscles": [
+   "upper_back"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "vertical_pull_machine",
+  "based_on": "Barbell Shrug"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "smith_machine"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "smith_machine_upright_row",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 4,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "shoulder_abduction"
+  ],
+  "name": "Smith Machine Upright Row",
+  "primary_muscles": [
+   "side_delts"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "front_delts"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "shoulder_abduction",
+  "based_on": "Cable Upright Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "kettlebell_front_squat",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Kettlebell Front Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "adductors",
+   "abdominals"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "squat_loaded",
+  "based_on": "Kettlebell Goblet Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "kettlebell_sumo_deadlift",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 2,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 3
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Kettlebell Sumo Deadlift",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "spinal_erectors",
+   "forearms"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "hinge_loaded",
+  "based_on": "Kettlebell Deadlift"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 3,
+   "local": 3,
+   "systemic": 2
+  },
+  "id": "kettlebell_romanian_deadlift",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 5,
+   "unsupported_hip_hinge": 4
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Kettlebell Romanian Deadlift",
+  "primary_muscles": [
+   "hamstrings"
+  ],
+  "secondary_muscles": [
+   "spinal_erectors",
+   "forearms",
+   "calves"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 5,
+  "status": "active",
+  "substitution_group": "hinge_single_leg",
+  "based_on": "Kettlebell Single-Leg RDL"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 25,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 3,
+   "local": 3,
+   "systemic": 3
+  },
+  "id": "kettlebell_single_arm_swing",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 2,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 4
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Kettlebell Single-Arm Swing",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "spinal_erectors",
+   "abdominals",
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "hinge_explosive",
+  "based_on": "Kettlebell Swing"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 25,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 3,
+   "local": 3,
+   "systemic": 3
+  },
+  "id": "kettlebell_high_pull",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 1,
+   "high_impact": 0,
+   "high_spinal_compression": 2,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 4
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Kettlebell High Pull",
+  "primary_muscles": [
+   "upper_back"
+  ],
+  "secondary_muscles": [
+   "spinal_erectors",
+   "abdominals",
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "hinge_explosive",
+  "based_on": "Kettlebell Swing"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "kettlebell_reverse_lunge",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 2,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 5,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Kettlebell Reverse Lunge",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "calves"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Dumbbell Reverse Lunge"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "kettlebell_walking_lunge",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 4,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Kettlebell Walking Lunge",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "calves"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Dumbbell Walking Lunge"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 2,
+   "local": 4,
+   "systemic": 3
+  },
+  "id": "kettlebell_bulgarian_split_squat",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 3,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 4,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 5,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Kettlebell Bulgarian Split Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "adductors",
+   "calves"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 5,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Dumbbell Bulgarian Split Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "kettlebell_floor_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 1,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Kettlebell Floor Press",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "front_delts"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "horizontal_push_loaded",
+  "based_on": "Dumbbell Floor Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 3,
+   "local": 3,
+   "systemic": 2
+  },
+  "id": "kettlebell_gorilla_row",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 2,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 2
+  },
+  "movement_patterns": [
+   "horizontal_pull"
+  ],
+  "name": "Kettlebell Gorilla Row",
+  "primary_muscles": [
+   "lats"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "rear_delts",
+   "forearms"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "horizontal_pull_loaded",
+  "based_on": "Kettlebell Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "kettlebell_push_press",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 4,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_push"
+  ],
+  "name": "Kettlebell Push Press",
+  "primary_muscles": [
+   "front_delts"
+  ],
+  "secondary_muscles": [
+   "side_delts",
+   "abdominals"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "vertical_push_loaded",
+  "based_on": "Kettlebell Overhead Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 2,
+   "local": 3,
+   "systemic": 4
+  },
+  "id": "kettlebell_thruster",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 3,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Kettlebell Thruster",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "glutes",
+   "triceps",
+   "abdominals"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "power_dumbbell",
+  "based_on": "Dumbbell Thruster"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 30,
+   "min": 0
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "mobility",
+  "fatigue_cost": {
+   "axial": 0,
+   "grip": 0,
+   "local": 0,
+   "systemic": 0
+  },
+  "id": "kettlebell_halo",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 1,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 1,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "mobility"
+  ],
+  "name": "Kettlebell Halo",
+  "primary_muscles": [
+   "side_delts"
+  ],
+  "secondary_muscles": [
+   "chest",
+   "upper_back"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "mobility_shoulder",
+  "based_on": "Shoulder Dislocate"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "kettlebell_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "Kettlebell Curl",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Dumbbell Biceps Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "kettlebell_overhead_triceps_extension",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 4,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 3,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_extension"
+  ],
+  "name": "Kettlebell Overhead Triceps Extension",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "elbow_extension",
+  "based_on": "Dumbbell Overhead Triceps Extension"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 60,
+   "min": 20
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "kettlebell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 5,
+   "local": 3,
+   "systemic": 3
+  },
+  "id": "kettlebell_suitcase_carry",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 2,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "carry"
+  ],
+  "name": "Kettlebell Suitcase Carry",
+  "primary_muscles": [
+   "obliques"
+  ],
+  "secondary_muscles": [
+   "upper_back",
+   "abdominals"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "carry",
+  "based_on": "Dumbbell Suitcase Carry"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 8,
+   "min": 3
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "trap_bar"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 0,
+   "local": 2,
+   "systemic": 3
+  },
+  "id": "trap_bar_jump",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 3,
+   "high_spinal_compression": 2,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 2,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Trap Bar Jump",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "calves",
+   "hamstrings"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "plyometric_lower",
+  "based_on": "Box Jump"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "ez_barbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "ez_bar_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 2,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 4,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "EZ Bar Curl",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Barbell Biceps Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "ez_barbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "ez_bar_preacher_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 4,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "EZ Bar Preacher Curl",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "secondary_muscles": [
+   "forearms"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Machine Preacher Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "ez_barbell"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 0,
+   "grip": 3,
+   "local": 2,
+   "systemic": 1
+  },
+  "id": "ez_bar_reverse_curl",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 3,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 2,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_flexion"
+  ],
+  "name": "EZ Bar Reverse Curl",
+  "primary_muscles": [
+   "forearms"
+  ],
+  "secondary_muscles": [],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "elbow_flexion",
+  "based_on": "Reverse Curl"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 4,
+   "local": 3,
+   "systemic": 2
+  },
+  "id": "landmine_row",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 3,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 3
+  },
+  "movement_patterns": [
+   "horizontal_pull"
+  ],
+  "name": "Landmine Row",
+  "primary_muscles": [
+   "lats"
+  ],
+  "secondary_muscles": [
+   "biceps",
+   "rear_delts",
+   "forearms"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_pull_loaded",
+  "based_on": "Meadows Row"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "advanced",
+  "equipment": [
+   "barbell"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 2,
+   "grip": 3,
+   "local": 3,
+   "systemic": 2
+  },
+  "id": "landmine_romanian_deadlift_single_leg",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 5,
+   "unsupported_hip_hinge": 4
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Landmine Romanian Deadlift Single-Leg",
+  "primary_muscles": [
+   "hamstrings"
+  ],
+  "secondary_muscles": [
+   "spinal_erectors",
+   "forearms",
+   "calves"
+  ],
+  "skill_demand": 4,
+  "stability_demand": 5,
+  "status": "active",
+  "substitution_group": "hinge_single_leg",
+  "based_on": "Dumbbell Single-Leg Romanian Deadlift"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "plate"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "plate_front_raise",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 2,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "shoulder_abduction"
+  ],
+  "name": "Plate Front Raise",
+  "primary_muscles": [
+   "front_delts"
+  ],
+  "secondary_muscles": [
+   "side_delts"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "shoulder_abduction",
+  "based_on": "Dumbbell Front Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "plate"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "weighted_sit_up",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 3,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "core_flexion"
+  ],
+  "name": "Weighted Sit-Up",
+  "primary_muscles": [
+   "abdominals"
+  ],
+  "secondary_muscles": [
+   "obliques"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "core_flexion",
+  "based_on": "Decline Crunch"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "pullup_bar"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "hanging_knee_raise",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 3,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "core_flexion"
+  ],
+  "name": "Hanging Knee Raise",
+  "primary_muscles": [
+   "abdominals"
+  ],
+  "secondary_muscles": [
+   "obliques"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "core_flexion",
+  "based_on": "Captain's Chair Leg Raise"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "bodyweight"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 0,
+   "grip": 1,
+   "local": 3,
+   "systemic": 2
+  },
+  "id": "bench_dip",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 4,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 4,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "elbow_extension"
+  ],
+  "name": "Bench Dip",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "elbow_extension_other",
+  "based_on": "Bodyweight Dip"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 5
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "bodyweight"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "close_grip_push_up",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 4,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 4,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Close-Grip Push-Up",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "secondary_muscles": [
+   "chest",
+   "front_delts",
+   "abdominals"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "elbow_extension",
+  "based_on": "Diamond Push-Up"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "bodyweight"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "wide_push_up",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 2,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 3,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Wide Push-Up",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "front_delts",
+   "abdominals"
+  ],
+  "skill_demand": 2,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_push_bodyweight",
+  "based_on": "Push-Up"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 30,
+   "min": 0
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "pullup_bar"
+  ],
+  "exercise_type": "mobility",
+  "fatigue_cost": {
+   "axial": 0,
+   "grip": 0,
+   "local": 1,
+   "systemic": 0
+  },
+  "id": "scapular_pull_up",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 2,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 2,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 1,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_pull"
+  ],
+  "name": "Scapular Pull-Up",
+  "primary_muscles": [
+   "upper_back"
+  ],
+  "secondary_muscles": [
+   "front_delts"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 2,
+  "status": "active",
+  "substitution_group": "vertical_pull_other",
+  "based_on": "Scapular Push-Up"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "bodyweight"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "wall_sit",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 1,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 1,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Wall Sit",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "squat_bodyweight",
+  "based_on": "Bodyweight Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 12,
+   "min": 6
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "bodyweight"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "cossack_squat",
+  "laterality": "unilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 2,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 3,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 3,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Cossack Squat",
+  "primary_muscles": [
+   "adductors"
+  ],
+  "secondary_muscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 4,
+  "status": "active",
+  "substitution_group": "single_leg_squat",
+  "based_on": "Dumbbell Lateral Lunge"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 25,
+   "min": 10
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "bodyweight"
+  ],
+  "exercise_type": "isolation",
+  "fatigue_cost": {
+   "axial": 0,
+   "grip": 0,
+   "local": 2,
+   "systemic": 1
+  },
+  "id": "frog_pump",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "hinge"
+  ],
+  "name": "Frog Pump",
+  "primary_muscles": [
+   "glutes"
+  ],
+  "secondary_muscles": [
+   "hamstrings"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "hip_thrust",
+  "based_on": "Bodyweight Glute Bridge"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 8,
+   "min": 3
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "bodyweight"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 0,
+   "local": 2,
+   "systemic": 3
+  },
+  "id": "burpee",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 3,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 2,
+   "loaded_deep_knee_flexion": 2,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Burpee",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "calves",
+   "hamstrings"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "plyometric_lower",
+  "based_on": "Box Jump"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 20,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "resistance_band"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "resistance_band_squat",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 1,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 0,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 1,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "squat"
+  ],
+  "name": "Resistance Band Squat",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "secondary_muscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "squat_bodyweight",
+  "based_on": "Bodyweight Squat"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "intermediate",
+  "equipment": [
+   "resistance_band"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "resistance_band_chest_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 2,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 0,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "horizontal_push"
+  ],
+  "name": "Resistance Band Chest Press",
+  "primary_muscles": [
+   "chest"
+  ],
+  "secondary_muscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "skill_demand": 3,
+  "stability_demand": 3,
+  "status": "active",
+  "substitution_group": "horizontal_push_loaded",
+  "based_on": "Cable Chest Press"
+ },
+ {
+  "aliases": [],
+  "coaching_notes": [],
+  "contraindication_tags": [],
+  "default_rep_range": {
+   "max": 15,
+   "min": 8
+  },
+  "default_rest_seconds": {
+   "max": 120,
+   "min": 60
+  },
+  "difficulty": "beginner",
+  "equipment": [
+   "resistance_band"
+  ],
+  "exercise_type": "compound",
+  "fatigue_cost": {
+   "axial": 1,
+   "grip": 1,
+   "local": 2,
+   "systemic": 2
+  },
+  "id": "resistance_band_overhead_press",
+  "laterality": "bilateral",
+  "movement_demands": {
+   "deep_ankle_dorsiflexion": 0,
+   "deep_shoulder_extension": 0,
+   "fixed_pronated_grip": 0,
+   "high_abduction_loading": 0,
+   "high_elbow_extension_load": 3,
+   "high_elbow_flexion_load": 0,
+   "high_impact": 0,
+   "high_spinal_compression": 0,
+   "high_wrist_extension": 0,
+   "loaded_deep_knee_flexion": 0,
+   "loaded_spinal_flexion": 0,
+   "overhead_loading": 3,
+   "single_leg_loading": 0,
+   "unsupported_hip_hinge": 0
+  },
+  "movement_patterns": [
+   "vertical_push"
+  ],
+  "name": "Resistance Band Overhead Press",
+  "primary_muscles": [
+   "front_delts"
+  ],
+  "secondary_muscles": [
+   "side_delts"
+  ],
+  "skill_demand": 1,
+  "stability_demand": 1,
+  "status": "active",
+  "substitution_group": "vertical_push_machine",
+  "based_on": "Machine Shoulder Press"
+ }
+]
